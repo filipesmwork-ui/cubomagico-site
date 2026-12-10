@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- RASCUNHO: retirar o noindex e a faixa de rascunho depois de revisto -->
 <meta name="robots" content="noindex">
-<meta name="description" content="Como o CUBO.AI trata os dados pessoais que envias através do pedido de contacto.">
+<meta name="description" content="Como o CUBO.AI trata dados pessoais: o formulário do site e as contas da aplicação.">
 <meta name="theme-color" content="#202227">
 <title>Política de privacidade · CUBO.AI</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,7 +53,14 @@ section p+p,section p+ul,section ul+p{margin-top:12px}
 ul{padding-left:1.2em}
 li{margin-top:6px}
 li::marker{color:var(--dim)}
-.todo{background:rgba(245,245,244,.08); color:var(--white); padding:0 .3em; font-style:italic}
+.todo{background:#F2D75B; color:#1B1D21; padding:0 .3em; font-style:normal; font-weight:400}
+.draft{border:1px dashed #F2D75B; color:var(--text)}
+.quem{margin-top:28px; padding:18px 20px; border:1px solid var(--line-2); background:rgba(233,233,234,.04)}
+.quem h2{margin-bottom:10px}
+.quem p{margin-top:6px}
+h3{font:500 .95rem/1.4 var(--font); letter-spacing:.08em; color:var(--white); margin:22px 0 6px}
+.foot a{color:var(--dim)}
+.foot a:hover{color:var(--white)}
 
 .foot{padding-block:40px 48px; border-top:1px solid var(--line); text-align:center; color:var(--dim); font-size:.78rem}
 @media (max-width:640px){ .back{letter-spacing:.16em} }
@@ -63,84 +70,130 @@ li::marker{color:var(--dim)}
 
 <header class="nav">
   <div class="wrap">
-    <a class="mark" href="index.html" aria-label="CUBO.AI, página inicial"><span class="cube" aria-hidden="true"><span>C</span><span>U</span><span>B</span><span>O</span></span></a>
-    <a class="back" href="index.html#pedir">Voltar ao site</a>
+    <a class="mark" href="/" aria-label="CUBO.AI, página inicial"><span class="cube" aria-hidden="true"><span>C</span><span>U</span><span>B</span><span>O</span></span></a>
+    <a class="back" href="/#pedir">Voltar ao site</a>
   </div>
 </header>
 
 <main class="wrap">
-  <p class="draft" role="note"><b>Rascunho para revisão.</b> Este texto foi preparado a partir do que o site faz hoje e ainda não foi validado juridicamente. Complete os campos assinalados e reveja antes de publicar.</p>
+  <p class="draft" role="note"><b>Rascunho — em revisão.</b> Este texto ainda não foi validado juridicamente nem está em vigor. Os campos a amarelo estão por preencher.</p>
 
   <h1 style="margin-top:40px">Política de privacidade</h1>
-  <p class="updated">Última atualização: 11 de novembro de 2026</p>
-  <p class="lede">Esta política explica que dados pessoais recolhemos quando nos pedes contacto através deste site, para que os usamos e que direitos tens sobre eles.</p>
+  <p class="updated">Versão 2026-12-15</p>
+
+  <div class="quem" aria-labelledby="quem">
+    <h2 id="quem">Quem somos</h2>
+    <p>Nome legal e forma jurídica: <span class="todo">[a preencher: nome legal e forma jurídica]</span></p>
+    <p>NIF: <span class="todo">[a preencher: NIF]</span></p>
+    <p>Sede: <span class="todo">[a preencher: morada]</span></p>
+    <p>Registo comercial, se aplicável: <span class="todo">[a preencher: conservatória e capital social, se for Lda]</span></p>
+    <p>Email para questões de privacidade: <span class="todo">[a preencher: email de privacidade]</span>. Enquanto não houver outro, usa <a href="mailto:geral@cubomagico.ai">geral@cubomagico.ai</a>.</p>
+    <p>Encarregado de proteção de dados: <span class="todo">[a preencher: indicar se existe ou se não foi designado]</span></p>
+  </div>
+
+  <p class="lede">Esta política explica que dados pessoais tratamos, para que os usamos e que direitos tens sobre eles.</p>
 
   <section aria-labelledby="p1">
-    <h2 id="p1">Quem é o responsável</h2>
-    <p>O responsável pelo tratamento dos dados é <span class="todo">[nome legal da entidade]</span>, com o NIF <span class="todo">[NIF]</span> e sede em <span class="todo">[morada]</span>, que opera o CUBO.AI.</p>
-    <p>Para qualquer questão sobre os teus dados, escreve para <a href="mailto:geral@cubomagico.ai">geral@cubomagico.ai</a>.</p>
+    <h2 id="p1">Dois papéis</h2>
+    <p>O CUBO.AI trata dados pessoais em dois papéis diferentes:</p>
+    <ul>
+      <li><b>Responsável pelo tratamento</b>, quando os dados são nossos: o formulário de pedido de contacto deste site e as contas e inscrições da aplicação (quem se inscreve, entra e usa o Cubo).</li>
+      <li><b>Subcontratante</b>, quando uma empresa cliente usa o Cubo com os seus próprios dados (faturas, extratos, contabilidade, clientes e fornecedores dela). Nesse caso a empresa é a responsável e nós tratamos os dados por conta dela, segundo as instruções que constam do Anexo A dos <a href="termos">Termos de utilização</a>.</li>
+    </ul>
+    <p>Esta política trata do primeiro papel. O segundo rege-se pelos Termos e pelo Anexo A.
   </section>
 
   <section aria-labelledby="p2">
     <h2 id="p2">Que dados recolhemos</h2>
-    <p>Apenas os que nos envias no formulário de pedido de contacto:</p>
+    <h3>No formulário do site</h3>
     <ul>
-      <li>nome;</li>
-      <li>email;</li>
-      <li>telefone, se o indicares;</li>
-      <li>nome da entidade ou empresa;</li>
+      <li>nome, email, telefone (se o indicares) e nome da entidade ou empresa;</li>
       <li>o tipo de apoio que procuras e a mensagem, se a escreveres;</li>
       <li>a tua autorização para usarmos estes dados para responder ao pedido.</li>
     </ul>
-    <p>Não pedimos dados sensíveis. Pedimos-te que não os incluas na mensagem.</p>
+    <h3>Na inscrição na aplicação</h3>
+    <ul>
+      <li>nome, email, nome da empresa e NIF;</li>
+      <li>o endereço IP e a data em que aceitaste os termos e a versão aceite;</li>
+      <li>a palavra-passe, que guardamos apenas de forma protegida (nunca em claro).</li>
+    </ul>
+    <h3>Na conta, depois de criada</h3>
+    <ul>
+      <li>dados de identificação e de acesso (nome, email, papel na empresa);</li>
+      <li>um registo de acessos: quem acedeu, quando, a que empresa, que ação e de que IP, sem o conteúdo. É guardado 12 meses e o gestor da empresa pode vê-lo.</li>
+    </ul>
+    <h3>Emails da aplicação</h3>
+    <p>Enviamos apenas emails necessários ao serviço: confirmação da inscrição, convites, redefinição de palavra-passe e avisos de segurança. Não enviamos publicidade.</p>
+    <p>Não pedimos dados sensíveis. Pedimos-te que não os incluas nas mensagens.
   </section>
 
   <section aria-labelledby="p3">
-    <h2 id="p3">Para que os usamos</h2>
-    <p>Usamos estes dados só para responder ao teu pedido e, se fizer sentido para a tua organização, para preparar uma proposta. Não os usamos para enviar publicidade nem os vendemos a ninguém.</p>
-    <p>O fundamento é o teu consentimento, dado ao marcar a caixa do formulário (artigo 6.º, n.º 1, alínea a) do RGPD), e as diligências pré-contratuais que nos pedes (alínea b).</p>
+    <h2 id="p3">Para que os usamos e com que fundamento</h2>
+    <ul>
+      <li>Responder ao pedido de contacto e preparar uma proposta: o teu consentimento, dado ao marcar a caixa do formulário (artigo 6.º, n.º 1, alínea a) do RGPD), e as diligências pré-contratuais que nos pedes (alínea b).</li>
+      <li>Criar e gerir a conta, confirmar a inscrição e prestar o serviço: execução do contrato (alínea b).</li>
+      <li>Segurança, prevenção de abusos e registo de acessos: o nosso interesse legítimo em proteger o serviço e os dados dos clientes (alínea f).</li>
+      <li>Provar que aceitaste os termos: o mesmo interesse legítimo (alínea f) e o cumprimento do contrato.</li>
+    </ul>
+    <p>Não usamos estes dados para publicidade nem os vendemos a ninguém. Uso para treino de modelos de IA: <span class="todo">[a preencher: confirmar e escrever a regra sobre uso de dados para treino]</span>.
   </section>
 
   <section aria-labelledby="p4">
-    <h2 id="p4">Quem tem acesso</h2>
-    <p>Os pedidos são entregues por email através do FormSubmit (formsubmit.co), um serviço que faz a ponte entre o formulário e a nossa caixa de correio. Este serviço trata os dados apenas para os entregar.</p>
-    <p>O site é alojado no GitHub Pages, da GitHub, Inc. As letras do site são carregadas a partir do Google Fonts, o que faz com que o teu navegador comunique o endereço IP à Google.</p>
-    <p>Alguns destes fornecedores podem tratar dados fora do Espaço Económico Europeu; quando isso acontece, fazem-no ao abrigo das garantias previstas no RGPD, como as cláusulas contratuais-tipo da Comissão Europeia.</p>
+    <h2 id="p4">Durante quanto tempo</h2>
+    <ul>
+      <li>Pedidos de contacto: 12 meses após o último contacto, ou até retirares o consentimento.</li>
+      <li>Inscrições por confirmar: apagadas ao fim de 30 dias depois de expirarem.</li>
+      <li>Conta: enquanto estiver ativa.</li>
+      <li>Registo de acessos: 12 meses.</li>
+      <li>Cópias de segurança: desaparecem ao fim de 14 dias.</li>
+      <li>O registo da aceitação dos termos (versão, data, IP) é guardado enquanto for preciso para provar essa aceitação <span class="todo">[a preencher: prazo de conservação]</span>.</li>
+    </ul>
   </section>
 
   <section aria-labelledby="p5">
-    <h2 id="p5">Durante quanto tempo</h2>
-    <p>Guardamos os dados do pedido durante 12 meses após o último contacto. Se passares a ser cliente, os dados passam a reger-se pelo contrato que celebrarmos. Se retirares o consentimento antes disso, apagamo-los.</p>
+    <h2 id="p5">Quem tem acesso</h2>
+    <p>Usamos fornecedores que tratam dados em nosso nome:</p>
+    <ul>
+      <li>FormSubmit (formsubmit.co), que entrega por email os pedidos do formulário do site;</li>
+      <li>GitHub Pages (GitHub, Inc.), que aloja este site;</li>
+      <li>Hetzner, que aloja a aplicação em servidores na União Europeia;</li>
+      <li>fornecedor de envio de email da aplicação: <span class="todo">[a preencher: fornecedor SMTP e país]</span>;</li>
+      <li>Tailscale, para a ligação segura entre os nossos sistemas;</li>
+      <li>Google Fonts, que serve as letras deste site: o teu navegador comunica o endereço IP à Google.</li>
+    </ul>
+    <p>A lista completa dos subcontratantes que tratam dados das empresas clientes está no Anexo B dos <a href="termos">Termos</a>. Quando algum destes serviços trata dados fora do Espaço Económico Europeu, fá-lo ao abrigo das garantias previstas no RGPD, como as cláusulas contratuais-tipo da Comissão Europeia.
   </section>
 
   <section aria-labelledby="p6">
-    <h2 id="p6">Os teus direitos</h2>
+    <h2 id="p6">Cookies e armazenamento local</h2>
+    <p>Este site não usa cookies nem ferramentas de análise ou publicidade.</p>
+    <p>A aplicação usa um único cookie, essencial, para manter a tua sessão iniciada. Guarda também no teu navegador (armazenamento local) a empresa escolhida, o tema, o motor do chat e outras preferências de ecrã (voz, período do resumo do email, gráficos abertos ou fechados), só para lembrar as tuas escolhas. Nada disto sai do teu navegador. Não usamos análise nem publicidade.
+  </section>
+
+  <section aria-labelledby="p7">
+    <h2 id="p7">Os teus direitos</h2>
     <p>Podes, a qualquer momento e sem custos:</p>
     <ul>
       <li>saber que dados temos sobre ti e pedir uma cópia;</li>
       <li>corrigir dados errados ou incompletos;</li>
       <li>pedir que os apaguemos;</li>
-      <li>limitar ou opor-se ao tratamento;</li>
-      <li>receber os dados num formato que possa levar para outro serviço;</li>
+      <li>limitar ou opor-te ao tratamento;</li>
+      <li>receber os dados num formato que possas levar para outro serviço;</li>
       <li>retirar o consentimento, sem afetar o que foi feito antes.</li>
     </ul>
-    <p>Para isso, basta escrever para <a href="mailto:geral@cubomagico.ai">geral@cubomagico.ai</a>. Respondemos no prazo máximo de um mês.</p>
-    <p>Se achares que os teus dados não foram bem tratados, podes apresentar queixa à Comissão Nacional de Proteção de Dados em <a href="https://www.cnpd.pt" rel="noopener">www.cnpd.pt</a>.</p>
-  </section>
-
-  <section aria-labelledby="p7">
-    <h2 id="p7">Cookies</h2>
-    <p>Este site não usa cookies nem ferramentas de análise ou publicidade.</p>
+    <p>Escreve para o email de privacidade indicado no topo. Respondemos no prazo máximo de um mês.</p>
+    <p>Se os dados forem de uma empresa cliente (papel de subcontratante), o pedido deve ser feito à empresa, que é a responsável; ajudamo-la a responder.</p>
+    <p>Se achares que os teus dados não foram bem tratados, podes apresentar queixa à Comissão Nacional de Proteção de Dados em <a href="https://www.cnpd.pt" rel="noopener">www.cnpd.pt</a>.
   </section>
 
   <section aria-labelledby="p8">
     <h2 id="p8">Alterações</h2>
-    <p>Se mudarmos esta política, publicamos a nova versão nesta página com a data de atualização.</p>
+    <p>Se mudarmos esta política, publicamos a nova versão nesta página com o número de versão. Se a mudança for importante, avisamos os utilizadores da aplicação.
   </section>
 </main>
 
 <footer class="foot">
-  <p>© 2026 CUBO.AI. Todos os direitos reservados.</p>
+  <p>© 2026 CUBO.AI. Todos os direitos reservados. · <a href="privacidade">Privacidade</a> · <a href="termos">Termos</a></p>
 </footer>
 
 </body>
